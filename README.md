@@ -9,7 +9,7 @@ Me especializo en diseñar la arquitectura y conectar plataformas: desde ecosist
 ### 🚀 En qué estoy trabajando actualmente
 
 * **Plataformas educativas potenciadas con IA (Uvirtual):** Moodle + n8n + IA .
-* **Plugins y conectores a medida para Moodle 4.x:** Desarrollo de módulos de actividad multimedia interactivos (`mod_mediaviewer`), tableros administrativos corporativos y servicios web REST para sincronización de datos de RRHH.
+* **Plugins y conectores a medida para Moodle 4.x:** Desarrollo de módulos de actividad multimedia interactivos, tableros administrativos corporativos y servicios web REST para sincronización de datos de RRHH.
 * **Automatización WordPress / WooCommerce:** Soluciones para gestión de inscripciones grupales, cotizaciones y emisión automatizada de constancias DC-3.
 * **Proyectos independientes:** Desarrollo de herramientas web interactivas y prototipos en 3D (Three.js).
 
@@ -32,7 +32,7 @@ Me especializo en diseñar la arquitectura y conectar plataformas: desde ecosist
 * **Moodle Developer Skills Specialist** (2025)
 * **Software Project Leader** (2024)
 * **Scrum Master** (2022)
-* **Licenciatura en Informática** — FES Cuautitlán, UNAM
+* **Licenciatura en Informática** (2010-2014)— FES Cuautitlán, UNAM
 
 ---
 
